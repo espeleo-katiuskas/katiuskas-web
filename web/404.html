@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>404 - ¡Perdidos en la cueva!</title>
+  <style>
+    body {
+      background: #1a1a1a;
+      color: #f0e68c;
+      font-family: "Comic Sans MS", sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      font-size: 6em;
+      margin: 0.2em 0;
+      color: #ffd700;
+    }
+    p {
+      font-size: 1.5em;
+      margin: 0.5em 0 1em;
+    }
+    a {
+      color: #ff6347;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .cave {
+      margin-top: 40px;
+    }
+    .cave span {
+      display: inline-block;
+      font-size: 4em;
+      animation: wobble 2s infinite;
+    }
+    @keyframes wobble {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(10deg); }
+      50% { transform: rotate(-10deg); }
+      75% { transform: rotate(10deg); }
+    }
+  </style>
+</head>
+<body>
+  <h1>404</h1>
+  <p>¡Ups! Parece que te has perdido en la cueva...</p>
+  <p>No encontramos la página que buscabas.</p>
+  <p><a href="/">Regresar a la entrada</a></p>
+
+  <div class="cave">
+    <span>🧗‍♂️</span>
+    <span>🕯️</span>
+    <span>🦇</span>
+    <span>🪨</span>
+  </div>
+
+  <p>Recuerda: incluso los exploradores más valientes se pierden a veces 😄</p>
+</body>
+</html>
